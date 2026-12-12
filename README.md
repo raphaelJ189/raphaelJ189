@@ -3,7 +3,7 @@
 
 **Software Developer · Computer Science Student**
 
-Based in Tanzania. I build backend systems, web applications and AI-powered tools, with a focus on simplicity and maintainability.
+I build backend systems, web applications and AI-powered tools, with a focus on simplicity and maintainability.
 
 ## Technical Stack
 
@@ -28,7 +28,7 @@ Based in Tanzania. I build backend systems, web applications and AI-powered tool
 
 ## Development Activity
 
-[![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=raphaelJ189&theme=github-compact&hide_border=true&bg_color=00000000&area=true&custom_title=Contribution%20Activity)](https://github.com/raphaelJ189)
+![GitHub Activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=raphaelJ189&theme=transparent)
 
 ---
 
